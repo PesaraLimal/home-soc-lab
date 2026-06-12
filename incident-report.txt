@@ -1,0 +1,38 @@
+# Incident Report
+
+## Incident Name
+
+SSH Brute Force Attack Simulation
+
+## Date & Time
+
+2026-06-12
+
+## Description
+
+Multiple failed SSH login attempts were generated from the Kali Linux machine against the Ubuntu endpoint.
+
+## Evidence
+
+* Wazuh alert generated
+* SSH authentication failed logs
+* Wireshark packet capture
+* UFW firewall log
+
+## Source IP
+kali
+
+## Target
+
+Ubuntu Endpoint
+
+## Impact
+
+Unauthorized login attempts detected. No successful compromise observed.
+
+## Recommendation
+
+* Use strong passwords
+* Enable SSH key authentication
+* Enable Fail2Ban
+* Monitor login attempts regularly
